@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "OI Startpage",
+  "short_name": "OI Startpage",
+  "version": "0.1.0",
+  "description": "仿 TUI/终端风格的新标签页：搜索、书签、比赛倒计时、rating 曲线、学习计划、TODO、倒数日，支持 base16 主题自定义。",
+  "chrome_url_overrides": {
+    "newtab": "index.html"
+  },
+  "permissions": ["storage"]
+}

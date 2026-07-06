@@ -1,0 +1,54 @@
+/**
+ * Base16 色槽变量 + 语义别名。
+ *
+ * 组件样式只应使用下方"语义别名"分组里的变量（--color-*），不要直接写
+ * var(--base0X) 或硬编码颜色值 —— 这样切换/调整主题时只需改这一份映射。
+ *
+ * :root 里的默认值对应 One Dark（设计稿配色），运行时 applyTheme() 会用
+ * theme/base16.ts 里的逻辑覆盖这些自定义属性，实现无需重新构建的换肤。
+ */
+:root {
+  /* base16 原始色槽（默认 One Dark，会被 applyTheme() 覆盖） */
+  --base00: #282c34;
+  --base01: #353b45;
+  --base02: #3e4451;
+  --base03: #545862;
+  --base04: #565c64;
+  --base05: #abb2bf;
+  --base06: #b6bdca;
+  --base07: #c8ccd4;
+  --base08: #e06c75;
+  --base09: #d19a66;
+  --base0A: #e5c07b;
+  --base0B: #98c379;
+  --base0C: #56b6c2;
+  --base0D: #61afef;
+  --base0E: #c678dd;
+  --base0F: #be5046;
+
+  /* 语义别名：背景 */
+  --color-bg: var(--base00);
+  --color-bg-alt: var(--base01);
+  --color-bg-selection: var(--base02);
+  --color-border: var(--base02);
+
+  /* 语义别名：前景/文字 */
+  --color-fg: var(--base05);
+  --color-fg-muted: var(--base03);
+  --color-fg-subtle: var(--base04);
+  --color-fg-strong: var(--base06);
+
+  /* 语义别名：状态/强调色 */
+  --color-error: var(--base08);
+  --color-warning: var(--base0A);
+  --color-success: var(--base0B);
+  --color-info: var(--base0C);
+  --color-accent: var(--base0D);
+  --color-keyword: var(--base0E);
+  --color-deprecated: var(--base0F);
+  --color-constant: var(--base09);
+
+  /* 字体 */
+  --font-mono:
+    ui-monospace, 'JetBrains Mono', 'Fira Code', 'Cascadia Code', Menlo, Consolas, monospace;
+}
